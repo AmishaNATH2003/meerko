@@ -148,13 +148,9 @@ export interface GuideShellProps {
   cta?: keyof typeof ctas;
   children: React.ReactNode;
   description: string;
-  /** When this page's facts were last checked (YYYY-MM-DD); defaults to the site-wide CHECKED_ON. */
-  updated?: string;
+  /** When this guide was last revised, if later than the shared CHECKED_ON date: shown as written, and as `iso` in the Article's dateModified. */
+  updated?: { label: string; iso: string };
 }
-
-const isoDate = (d: string) => new Date(`${d}T00:00:00Z`);
-const shortDate = (d: string) =>
-  new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(isoDate(d));
 
 const meta = "font-plex text-[12.5px] tracking-[0.6px] text-lk-dim uppercase";
 const smallHead =
@@ -185,7 +181,7 @@ export function GuideShell({
     "@type": "Article",
     headline: h1,
     description,
-    dateModified: updated ?? "2026-10-06",
+    dateModified: updated?.iso ?? "2026-10-06",
     publisher: { "@type": "Organization", name: "Meerko", url: site.url },
   };
   return (
@@ -243,14 +239,7 @@ export function GuideShell({
                   </div>
                 </div>
                 <p className="flex flex-wrap gap-x-5 gap-y-1">
-                  <span className={meta}>
-                    Updated{" "}
-                    {updated ? (
-                      <time dateTime={updated}>{shortDate(updated)}</time>
-                    ) : (
-                      CHECKED_ON
-                    )}
-                  </span>
+                  <span className={meta}>Updated {updated?.label ?? CHECKED_ON}</span>
                   <span className={meta}>Facts link to their sources</span>
                 </p>
               </header>

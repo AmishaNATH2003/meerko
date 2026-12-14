@@ -46,7 +46,7 @@ export default function Page() {
       eyebrow="Guide · Deliverability"
       h1="Gmail email limits: how many emails you can send a day"
       description={metadata.description as string}
-      updated="2026-12-14"
+      updated={{ label: "14 Dec 2026", iso: "2026-12-14" }}
       lead={
         <div className="flex flex-col gap-4">
           <p>

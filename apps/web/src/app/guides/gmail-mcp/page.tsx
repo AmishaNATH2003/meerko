@@ -127,8 +127,8 @@ export default function Page() {
         Grok lists Gmail and Google Calendar among its built-in connectors, which sign in with OAuth.<Cite s={S.grok} /> xAI&apos;s page
         doesn&apos;t say what the Gmail connector can do beyond that, so we won&apos;t guess. ChatGPT, once you connect Gmail or
         Outlook, can draft an email and send it from the chat when you choose to, on the web on Plus, Pro, Business and Enterprise plans.
-        <Cite s={S.openaiNotes} /> More in{" "}
-        <a href="/guides/can-chatgpt-send-emails" className="text-accent hover:underline">Can ChatGPT send emails?</a>
+        <Cite s={S.openaiNotes} /> What ChatGPT&apos;s Gmail app does and doesn&apos;t do is in{" "}
+        <a href="/guides/can-chatgpt-send-emails#chatgpt-gmail" className="text-accent hover:underline">ChatGPT with Gmail</a>.
       </p>
       <p>
         Community servers fill the gaps. GongRzhe&apos;s Gmail-MCP-Server runs locally (with npx or Docker) using your own Google Cloud

@@ -85,6 +85,8 @@ export default function Page() {
       <p>
         Meerko looks up each person&apos;s work email from their name and company domain, then verifies it. Rows come back with the email,
         how certain it is, and whether it&apos;s deliverable. Not every CTO has a findable address; the ones that don&apos;t cost nothing.
+        How this compares with a standalone email finder is on the{" "}
+        <a href="/alternatives/snov" className="text-lk-lime hover:underline">Snov.io alternative</a> page.
       </p>
       <Callout>
         <p>

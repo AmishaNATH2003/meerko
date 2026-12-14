@@ -72,6 +72,8 @@ export const smartleadSources ={ pricing: { label: "Smartlead pricing", url: "ht
 export const hunterSources = { pricing: { label: "Hunter pricing", url: "https://hunter.io/pricing" } };
 /** Woodpecker, for /alternatives/woodpecker. Woodpecker's own pricing page (plans, add-ons, feature list and FAQ), checked 7 Dec 2026. */
 export const woodpeckerSources = { pricing: { label: "Woodpecker pricing", url: "https://woodpecker.co/pricing/" } };
+/** Snov.io, for /alternatives/snov. Snov.io's own pricing page (plan cards, plan comparison table and FAQ), checked 14 Dec 2026. */
+export const snovSources = { pricing: { label: "Snov.io pricing", url: "https://snov.io/pricing" } };
 
 /** For /docs/crm. Checked 10 Nov 2026. */
 export const crmSources = {
