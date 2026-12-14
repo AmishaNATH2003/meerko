@@ -40,6 +40,12 @@ export const googleSources = {
     url: "https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace",
   },
   senderGuidelines: { label: "Gmail Help: Email sender guidelines", url: "https://support.google.com/a/answer/81126" },
+  /** Checked 14 Dec 2026: 10,000 messages and 10,000 unique recipients per user per 24 hours, 100 recipients per SMTP transaction, counted apart from Gmail's limits. */
+  smtpRelayLimits: { label: "Google Workspace Admin Help: Route outgoing SMTP relay messages through Google", url: "https://support.google.com/a/answer/2956491" },
+  /** Checked 14 Dec 2026: the 550 5.4.5, 550 5.7.1, 421 4.7.28 and 450 4.2.1 texts quoted on /guides/gmail-sending-limits. */
+  smtpErrors: { label: "Google Workspace Admin Help: SMTP error reference", url: "https://support.google.com/a/answer/3726730" },
+  /** Checked 14 Dec 2026: 6,000 quota units per user per minute, messages.send costs 100, 500 recipients per message, 403 on excess. */
+  gmailApiQuota: { label: "Gmail API: Usage limits", url: "https://developers.google.com/workspace/gmail/api/reference/quota" },
   /** Checked 10 Nov 2026: why App passwords can be missing, and that a password change revokes them. */
   appPasswords: { label: "Google Account Help: Sign in with app passwords", url: "https://support.google.com/accounts/answer/185833" },
   imapAdmin: { label: "Google Workspace Admin Help: Turn POP & IMAP on or off for users", url: "https://support.google.com/a/answer/105694" },

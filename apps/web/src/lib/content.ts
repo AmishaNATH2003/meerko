@@ -55,7 +55,7 @@ export const guides: GuideEntry[] = [
     slug: "gmail-sending-limits",
     topic: "Deliverability",
     title: "Gmail sending limits",
-    summary: "Daily limits for Gmail and Google Workspace, from Google's own pages, and how to stay under them.",
+    summary: "Gmail's daily email limits for personal, Workspace, trial, SMTP relay and API sending, what each limit error means, and how to stay under them.",
     crossLinks: ["cold-email-follow-up"],
   },
   {
