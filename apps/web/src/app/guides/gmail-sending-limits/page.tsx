@@ -278,7 +278,8 @@ export default function Page() {
       </ul>
       <p>
         Setting the limit and connecting mailboxes is covered in the{" "}
-        <a href="/docs/mailboxes" className="text-accent hover:underline">mailboxes docs</a>.
+        <a href="/docs/mailboxes" className="text-accent hover:underline">mailboxes docs</a>. Coming from a Gmail mail merge tool? See
+        the <a href="/alternatives/gmass" className="text-accent hover:underline">GMass alternative</a> comparison.
       </p>
     </GuideShell>
   );

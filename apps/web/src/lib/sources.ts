@@ -79,6 +79,13 @@ export const lushaSources = {
 };
 /** Snov.io, for /alternatives/snov. Snov.io's own pricing page (plan cards, plan comparison table and FAQ), checked 14 Dec 2026. */
 export const snovSources = { pricing: { label: "Snov.io pricing", url: "https://snov.io/pricing" } };
+/** GMass, for /alternatives/gmass. Its pricing page (plan features, prices shown in the visitor's local currency), its FAQ
+ *  and its MCP server post (20 Nov 2026), checked 14 Dec 2026. */
+export const gmassSources = {
+  pricing: { label: "GMass pricing", url: "https://www.gmass.co/pricing" },
+  faq: { label: "GMass FAQ", url: "https://www.gmass.co/faq" },
+  mcp: { label: "GMass blog: GMass MCP Server", url: "https://www.gmass.co/blog/mcp-server/" },
+};
 
 /** For /docs/crm. Checked 10 Nov 2026. */
 export const crmSources = {

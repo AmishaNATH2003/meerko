@@ -28,7 +28,8 @@ export default function GmailIntegration() {
         <p>
           Meerko sends each lead their own email from your Gmail or Google Workspace inbox, filled in from their row in a table. Follow-ups
           go out days later in the same thread, and the sequence stops for anyone who answers. Every email sits in your Sent folder and every
-          reply lands in your inbox.
+          reply lands in your inbox. Sending mail merges with GMass today? See the{" "}
+          <a href="/alternatives/gmass" className="text-lk-lime hover:underline">GMass alternative</a>.
         </p>
       }
       steps={[
