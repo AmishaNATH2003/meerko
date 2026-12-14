@@ -181,7 +181,7 @@ export const guides: GuideEntry[] = [
     slug: "can-claude-send-emails",
     topic: "AI agents",
     title: "Can Claude send emails?",
-    summary: "The direct answer, what Claude's Gmail connector can do, and how to send and follow up from Claude or ChatGPT.",
+    summary: "Email with Claude: sending, reading and following up, connecting Gmail or Outlook, and running sequences from Claude.",
     crossLinks: ["cold-email-follow-up", "gmail-sending-limits"],
   },
   {

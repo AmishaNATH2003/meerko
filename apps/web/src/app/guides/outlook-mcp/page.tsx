@@ -124,7 +124,8 @@ export default function Page() {
         On Team and Enterprise plans an organization owner enables the connector, a Microsoft Entra Global Administrator grants consent
         once for the tenant, and then each member connects their own account. Personal Microsoft accounts need no admin setup, and
         aren&apos;t shown on Team and Enterprise plans.<Cite s={S.claudeM365} /> For Gmail, see{" "}
-        <a href="/guides/gmail-mcp" className={link}>Gmail MCP</a>.
+        <a href="/guides/gmail-mcp" className={link}>Gmail MCP</a>; for sending, reading and following up with Claude in general, see{" "}
+        <a href="/guides/can-claude-send-emails" className={link}>email with Claude</a>.
       </p>
 
       <H2 id="chatgpt">ChatGPT with Outlook</H2>
