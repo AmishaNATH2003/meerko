@@ -145,7 +145,7 @@ const corePages: Record<CoreSlug, AssistantPage> = {
     ],
     sources: [docsSources.claudeConnectors],
     guide: { href: "/guides/claude-for-sales", label: "Claude connectors, explained" },
-    emailGuide: { href: "/guides/can-claude-send-emails", label: "Email with Claude" },
+    inboxGuide: { href: "/guides/can-claude-send-emails", label: "Email with Claude" },
     docs: "/docs/claude",
   },
 
@@ -241,6 +241,7 @@ const corePages: Record<CoreSlug, AssistantPage> = {
     ],
     sources: [docsSources.chatgptMcp],
     guide: { href: "/guides/chatgpt-for-sales", label: "ChatGPT connectors, explained" },
+    inboxGuide: { href: "/guides/can-chatgpt-send-emails#chatgpt-gmail", label: "ChatGPT with Gmail" },
     docs: "/docs/chatgpt",
   },
 

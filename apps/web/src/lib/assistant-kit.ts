@@ -67,8 +67,8 @@ export interface AssistantPage {
   sources: Source[];
   /** Our guide to the assistant's connectors, where there is one. */
   guide?: { href: string; label: string };
-  /** Our guide to email with this assistant (sending, reading, connecting a mailbox), where there is one. */
-  emailGuide?: { href: string; label: string };
+  /** Our guide to using the assistant with the user's own inbox, linked from the mailbox box, where there is one. */
+  inboxGuide?: { href: string; label: string };
   docs: string;
 }
 

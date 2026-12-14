@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 // Targets "can claude send emails" (polynode-co/meerko#62) and "claude email" (polynode-co/meerko#174). Claims about Claude's
 // Gmail and Microsoft 365 connectors cite Anthropic's own pages, read on 14 Dec 2026; ChatGPT claims reuse the sources cited by
 // /guides/chatgpt-for-sales.
-const UPDATED = "2026-12-14";
+const UPDATED = { label: "14 Dec 2026", iso: "2026-12-14" };
 
 export const metadata: Metadata = {
   title: "Claude Email: Can Claude Send Emails from Gmail or Outlook? | Meerko",
