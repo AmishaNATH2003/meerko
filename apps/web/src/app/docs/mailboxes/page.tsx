@@ -129,8 +129,9 @@ export default function Page() {
       />
       <p>
         Start low on a new inbox, e.g. 30 to 50 a day, and raise it slowly. Answers you approve from the inbox count toward the limit
-        too. More on staying out of spam in the <L href="/guides/gmail-sending-limits">Gmail sending limits</L> and{" "}
-        <L href="/guides/email-deliverability">deliverability</L> guides.
+        too. Google&apos;s own daily caps and their error messages are in the{" "}
+        <L href="/guides/gmail-sending-limits">Gmail sending limits</L> guide, and staying out of spam in the{" "}
+        <L href="/guides/email-deliverability">deliverability</L> guide.
       </p>
       <AskAgent>Set my main mailbox to 30 emails a day, with the sender name &quot;Ana from Acme&quot;.</AskAgent>
 
