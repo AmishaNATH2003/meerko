@@ -66,6 +66,11 @@ export const smartleadSources ={ pricing: { label: "Smartlead pricing", url: "ht
 export const hunterSources = { pricing: { label: "Hunter pricing", url: "https://hunter.io/pricing" } };
 /** Woodpecker, for /alternatives/woodpecker. Woodpecker's own pricing page (plans, add-ons, feature list and FAQ), checked 7 Dec 2026. */
 export const woodpeckerSources = { pricing: { label: "Woodpecker pricing", url: "https://woodpecker.co/pricing/" } };
+/** Lusha, for /alternatives/lusha. Lusha's own pricing page (plans, feature table and FAQ) and Engage page (FAQ), checked 14 Dec 2026. */
+export const lushaSources = {
+  pricing: { label: "Lusha pricing", url: "https://www.lusha.com/pricing/" },
+  engage: { label: "Lusha Engage", url: "https://www.lusha.com/engage/" },
+};
 
 /** For /docs/crm. Checked 10 Nov 2026. */
 export const crmSources = {

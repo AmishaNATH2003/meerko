@@ -97,7 +97,8 @@ export default function Page() {
       </Sample>
       <p>
         In Meerko a found email costs 5 credits and a verification 1; lookups that find nothing are free. More in{" "}
-        <a href="/docs/emails" className={link}>emails</a> and <a href="/pricing" className={link}>pricing</a>.
+        <a href="/docs/emails" className={link}>emails</a> and <a href="/pricing" className={link}>pricing</a>. Coming from a contact-data
+        tool like Lusha? See the <a href="/alternatives/lusha" className={link}>Lusha alternative</a> page.
       </p>
 
       <H2 id="sequence">4. Write the sequence</H2>

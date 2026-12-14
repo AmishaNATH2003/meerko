@@ -250,6 +250,7 @@ export const alternatives: AlternativeEntry[] = [
   { slug: "oxygen", name: "Oxygen", logo: "/logos/oxygen.png", summary: "Oxygen's plans, credit prices and mailbox fees next to Meerko, from Oxygen's own pricing page." },
   { slug: "mailshake", name: "Mailshake", logo: "/logos/mailshake.png", summary: "Mailshake's plans, sending limits and add-ons next to Meerko, from Mailshake's own pricing page." },
   { slug: "woodpecker", name: "Woodpecker", logo: "/logos/woodpecker.png", summary: "Woodpecker's cold email and LinkedIn plans next to Meerko, from Woodpecker's own pricing page." },
+  { slug: "lusha", name: "Lusha", logo: "/logos/lusha.png", summary: "Lusha's contact-data plans, credits and Engage sequences next to Meerko, from Lusha's own pages." },
 ];
 
 /** Head-to-head pages under /compare: two other tools side by side, Meerko as a third option. */
