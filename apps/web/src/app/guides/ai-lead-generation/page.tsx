@@ -97,7 +97,8 @@ export default function Page() {
       </Sample>
       <p>
         In Meerko a found email costs 5 credits and a verification 1; lookups that find nothing are free. More in{" "}
-        <a href="/docs/emails" className={link}>emails</a> and <a href="/pricing" className={link}>pricing</a>.
+        <a href="/docs/emails" className={link}>emails</a> and <a href="/pricing" className={link}>pricing</a>. Using an email finder
+        like Snov.io today? See the <a href="/alternatives/snov" className={link}>Snov.io alternative</a> page.
       </p>
 
       <H2 id="sequence">4. Write the sequence</H2>
