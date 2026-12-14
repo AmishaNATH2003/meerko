@@ -71,6 +71,8 @@ export const lushaSources = {
   pricing: { label: "Lusha pricing", url: "https://www.lusha.com/pricing/" },
   engage: { label: "Lusha Engage", url: "https://www.lusha.com/engage/" },
 };
+/** Snov.io, for /alternatives/snov. Snov.io's own pricing page (plan cards, plan comparison table and FAQ), checked 14 Dec 2026. */
+export const snovSources = { pricing: { label: "Snov.io pricing", url: "https://snov.io/pricing" } };
 
 /** For /docs/crm. Checked 10 Nov 2026. */
 export const crmSources = {
