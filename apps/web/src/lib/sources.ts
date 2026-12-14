@@ -66,6 +66,13 @@ export const smartleadSources ={ pricing: { label: "Smartlead pricing", url: "ht
 export const hunterSources = { pricing: { label: "Hunter pricing", url: "https://hunter.io/pricing" } };
 /** Woodpecker, for /alternatives/woodpecker. Woodpecker's own pricing page (plans, add-ons, feature list and FAQ), checked 7 Dec 2026. */
 export const woodpeckerSources = { pricing: { label: "Woodpecker pricing", url: "https://woodpecker.co/pricing/" } };
+/** GMass, for /alternatives/gmass. Its pricing page (plan features, prices shown in the visitor's local currency), its FAQ
+ *  and its MCP server post (20 Nov 2026), checked 14 Dec 2026. */
+export const gmassSources = {
+  pricing: { label: "GMass pricing", url: "https://www.gmass.co/pricing" },
+  faq: { label: "GMass FAQ", url: "https://www.gmass.co/faq" },
+  mcp: { label: "GMass blog: GMass MCP Server", url: "https://www.gmass.co/blog/mcp-server/" },
+};
 
 /** For /docs/crm. Checked 10 Nov 2026. */
 export const crmSources = {

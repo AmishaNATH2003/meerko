@@ -250,6 +250,7 @@ export const alternatives: AlternativeEntry[] = [
   { slug: "oxygen", name: "Oxygen", logo: "/logos/oxygen.png", summary: "Oxygen's plans, credit prices and mailbox fees next to Meerko, from Oxygen's own pricing page." },
   { slug: "mailshake", name: "Mailshake", logo: "/logos/mailshake.png", summary: "Mailshake's plans, sending limits and add-ons next to Meerko, from Mailshake's own pricing page." },
   { slug: "woodpecker", name: "Woodpecker", logo: "/logos/woodpecker.png", summary: "Woodpecker's cold email and LinkedIn plans next to Meerko, from Woodpecker's own pricing page." },
+  { slug: "gmass", name: "GMass", logo: "/logos/gmass.png", summary: "GMass's mail merge and cold email inside Gmail next to Meerko, from GMass's own pricing page and FAQ." },
 ];
 
 /** Head-to-head pages under /compare: two other tools side by side, Meerko as a third option. */

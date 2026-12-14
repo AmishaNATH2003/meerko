@@ -95,7 +95,8 @@ export default function Page() {
       </ul>
       <p>
         Meerko builds this in: each connected mailbox has a daily limit (50 by default), sends only inside the sequence&apos;s
-        weekday window, and spaces emails out instead of sending them at once.
+        weekday window, and spaces emails out instead of sending them at once. Coming from a Gmail mail merge tool? See the{" "}
+        <a href="/alternatives/gmass" className="text-accent hover:underline">GMass alternative</a> comparison.
       </p>
     </GuideShell>
   );
