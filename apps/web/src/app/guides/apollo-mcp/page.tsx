@@ -123,7 +123,8 @@ export default function Page() {
       <p>
         Most clients let you set each tool to always allow, require approval or block it. Apollo recommends requiring approval for any
         action that uses credits.<Cite s={S.apollo} /> Apollo&apos;s plans are on our{" "}
-        <a href="/alternatives/apollo" className={link}>Apollo alternative</a> page.
+        <a href="/alternatives/apollo" className={link}>Apollo alternative</a> page. Lusha, another contact-data tool, also has an
+        MCP server; see the <a href="/alternatives/lusha" className={link}>Lusha alternative</a> page.
       </p>
 
       <H2 id="compare">Apollo MCP and Meerko side by side</H2>

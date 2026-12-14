@@ -53,7 +53,7 @@ export default function Page() {
       faq={[
         [
           "Can Claude send emails from Gmail?",
-          "Anthropic's help center says the Gmail connector can send, reply and forward, asking for approval before each by default. Its connector docs page still describes the connector as read-only, so check what your account shows.",
+          "Yes. Anthropic's help center and connector docs both say the Gmail connector can send, reply and forward, and outside Auto mode Claude asks for approval before each by default.",
         ],
         [
           "Is there an official Gmail MCP server?",
@@ -99,15 +99,13 @@ export default function Page() {
       <H2 id="claude">Claude&apos;s Gmail connector</H2>
       <p>
         Anthropic&apos;s help center lists what Claude can do with Gmail: search and read email, draft messages, send, reply and forward,
-        manage labels and threads, and list your drafts. By default Claude asks for your approval before each send, reply or forward. It
-        can&apos;t read attachment content, only metadata, and Google&apos;s API rate limits apply.<Cite s={S.claudeHelp} />
+        manage labels and threads, and list your drafts. Outside Auto mode, Claude asks for your approval before each send, reply or
+        forward by default. It can open attachments up to about 12 MB, and Google&apos;s API rate limits apply.<Cite s={S.claudeHelp} />
       </p>
       <p>
-        Anthropic&apos;s separate connector docs page describes it more narrowly: it says Claude reads and searches email only and
-        can&apos;t create, send or modify messages.<Cite s={S.claudeDocs} /> The two pages disagree as of today, so check the permissions
-        Google shows when you connect. The help center notes that Google&apos;s consent screen mentions sending.<Cite s={S.claudeHelp} />{" "}
-        For the short answer on sending, see{" "}
-        <a href="/guides/can-claude-send-emails" className="text-accent hover:underline">Can Claude send emails?</a>
+        Anthropic&apos;s connector docs page lists the same sending tools, plus moving email to Trash and marking it as spam.
+        <Cite s={S.claudeDocs} /> For everything else Claude does with email, from reading to follow-ups, see{" "}
+        <a href="/guides/can-claude-send-emails" className="text-accent hover:underline">email with Claude</a>.
       </p>
       <p>
         On Team and Enterprise plans an Owner enables the connector first, and decides whether members may let sends run without asking
@@ -127,8 +125,8 @@ export default function Page() {
         Grok lists Gmail and Google Calendar among its built-in connectors, which sign in with OAuth.<Cite s={S.grok} /> xAI&apos;s page
         doesn&apos;t say what the Gmail connector can do beyond that, so we won&apos;t guess. ChatGPT, once you connect Gmail or
         Outlook, can draft an email and send it from the chat when you choose to, on the web on Plus, Pro, Business and Enterprise plans.
-        <Cite s={S.openaiNotes} /> More in{" "}
-        <a href="/guides/can-chatgpt-send-emails" className="text-accent hover:underline">Can ChatGPT send emails?</a>
+        <Cite s={S.openaiNotes} /> What ChatGPT&apos;s Gmail app does and doesn&apos;t do is in{" "}
+        <a href="/guides/can-chatgpt-send-emails#chatgpt-gmail" className="text-accent hover:underline">ChatGPT with Gmail</a>.
       </p>
       <p>
         Community servers fill the gaps. GongRzhe&apos;s Gmail-MCP-Server runs locally (with npx or Docker) using your own Google Cloud

@@ -181,15 +181,15 @@ export const guides: GuideEntry[] = [
     slug: "can-claude-send-emails",
     topic: "AI agents",
     title: "Can Claude send emails?",
-    summary: "The direct answer, what Claude's Gmail connector can do, and how to send and follow up from Claude or ChatGPT.",
+    summary: "Email with Claude: sending, reading and following up, connecting Gmail or Outlook, and running sequences from Claude.",
     crossLinks: ["cold-email-follow-up", "gmail-sending-limits"],
   },
   {
     slug: "can-chatgpt-send-emails",
     topic: "AI agents",
     title: "Can ChatGPT send emails?",
-    summary: "The direct answer, what ChatGPT can send from Gmail or Outlook, and how to run sequences with follow-ups from it.",
-    crossLinks: ["cold-email-follow-up", "gmail-sending-limits"],
+    summary: "The direct answer, what ChatGPT's Gmail app does and doesn't do, and how to send and follow up from Gmail with Meerko.",
+    crossLinks: ["gmail-mcp", "cold-email-follow-up", "gmail-sending-limits"],
   },
   {
     slug: "grok-connectors",
@@ -251,6 +251,7 @@ export const alternatives: AlternativeEntry[] = [
   { slug: "mailshake", name: "Mailshake", logo: "/logos/mailshake.png", summary: "Mailshake's plans, sending limits and add-ons next to Meerko, from Mailshake's own pricing page." },
   { slug: "woodpecker", name: "Woodpecker", logo: "/logos/woodpecker.png", summary: "Woodpecker's cold email and LinkedIn plans next to Meerko, from Woodpecker's own pricing page." },
   { slug: "snov", name: "Snov.io", logo: "/logos/snov.png", summary: "Snov.io's email finder, drip campaigns and plans next to Meerko, from Snov.io's own pricing page." },
+  { slug: "lusha", name: "Lusha", logo: "/logos/lusha.png", summary: "Lusha's contact-data plans, credits and Engage sequences next to Meerko, from Lusha's own pages." },
   { slug: "gmass", name: "GMass", logo: "/logos/gmass.png", summary: "GMass's mail merge and cold email inside Gmail next to Meerko, from GMass's own pricing page and FAQ." },
 ];
 
