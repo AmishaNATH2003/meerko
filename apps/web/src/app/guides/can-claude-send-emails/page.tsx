@@ -4,18 +4,25 @@ import type { Source } from "@/components/lookout/docs/guide";
 import { mcpUrl } from "@/lib/meerko";
 import { site } from "@/lib/site";
 
-// Targets "can claude send emails" (polynode-co/meerko#62). Claims about Claude and ChatGPT reuse the sources already cited
-// by /guides/gmail-mcp, /guides/claude-for-sales and /guides/chatgpt-for-sales.
+// Targets "can claude send emails" (polynode-co/meerko#62) and "claude email" (polynode-co/meerko#174). Claims about Claude's
+// Gmail and Microsoft 365 connectors cite Anthropic's own pages, read on 14 Dec 2026; ChatGPT claims reuse the sources cited by
+// /guides/chatgpt-for-sales.
+const UPDATED = "2026-12-14";
+
 export const metadata: Metadata = {
-  title: "Can Claude Send Emails? A Direct Answer and How-To | Meerko",
+  title: "Claude Email: Can Claude Send Emails from Gmail or Outlook? | Meerko",
   description:
-    "Can Claude send emails? Not on its own: it sends through a connector you add. What Claude's Gmail connector can do, and how to send and follow up from Claude or ChatGPT.",
+    "Can Claude send emails? Yes, through a connector. How email with Claude works: sending, reading and following up, and how to connect Gmail or Outlook to Claude.",
   alternates: { canonical: "/guides/can-claude-send-emails" },
 };
 
 const S = {
   claudeHelp: { label: "Claude Help: Use Google Workspace connectors", url: "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" },
   claudeDocs: { label: "Claude docs: Gmail connector", url: "https://claude.com/docs/connectors/google/gmail" },
+  claudeM365: {
+    label: "Claude Help: Enable and use the Microsoft 365 connector",
+    url: "https://support.claude.com/en/articles/12542951-enable-and-use-the-microsoft-365-connector",
+  },
   customConnectors: {
     label: "Claude Help: Getting started with custom connectors using remote MCP",
     url: "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp",
@@ -32,18 +39,21 @@ export default function Page() {
     <GuideShell
       slug="can-claude-send-emails"
       eyebrow="Guide · AI agents"
-      h1="Can Claude send emails? A direct answer and how-to"
+      h1="Can Claude send emails? Email with Claude, from Gmail or Outlook"
       description={metadata.description as string}
+      updated={UPDATED}
       lead={
         <p>
           Can Claude send emails? Not on its own: in a plain chat Claude writes the email, and you send it. It can send once you add a
           connector that has a sending tool, such as Claude&apos;s Gmail connector, which asks for your approval before each send by
-          default. To send a sequence that follows up on its own and stops when someone replies, connect an outbound tool such as Meerko
-          to Claude or ChatGPT.
+          default outside Auto mode. To send a sequence that follows up on its own and stops when someone replies, connect an outbound
+          tool such as Meerko to Claude or ChatGPT.
         </p>
       }
       toc={[
         ["answer", "What Claude can and can't do with email"],
+        ["email", "Email with Claude: send, read and follow up"],
+        ["connect", "How to connect Gmail or Outlook to Claude"],
         ["gmail", "Claude's Gmail connector"],
         ["how-to", "How to send email from Claude or ChatGPT with Meerko"],
         ["approval", "Approving what gets sent"],
@@ -56,11 +66,19 @@ export default function Page() {
         ],
         [
           "Can Claude send emails from Gmail?",
-          "Anthropic's help center says the Gmail connector can send, reply and forward, asking for approval before each by default. Its connector docs page still describes the connector as read-only, so check what your account shows when you connect.",
+          "Yes. Claude's Gmail connector can send, reply to and forward email, and outside Auto mode it asks for your approval before each by default. It's available on every Claude plan; on Team and Enterprise an Owner enables it first.",
+        ],
+        [
+          "Can Claude read my email?",
+          "Yes, once you connect Gmail or Microsoft 365. Claude searches and reads only the mail your own account can already reach.",
+        ],
+        [
+          "Can I connect Outlook to Claude?",
+          "Yes, with Claude's Microsoft 365 connector, on every Claude plan. It's read-only by default: Claude sends Outlook email only if your organization turns on the connector's write tools.",
         ],
         [
           "Can Claude send follow-up emails automatically?",
-          "Not with a plain Gmail connector: Claude sends only while you're chatting with it. Follow-ups that go out days later and stop when someone replies need a server that keeps running after the chat closes, which is what Meerko does.",
+          "Not with a mail connector alone: it gives Claude tools to send, but nothing that remembers which step each person is on, stops when someone replies, or holds to a daily limit. Sequences that do that need a server that keeps running after the chat closes, which is what Meerko does.",
         ],
         [
           "Can ChatGPT send emails the same way?",
@@ -96,20 +114,62 @@ export default function Page() {
         <a href="/guides/gmail-mcp" className={link}>Gmail MCP guide</a>.
       </p>
 
+      <H2 id="email">Email with Claude: send, read and follow up</H2>
+      <p>
+        &quot;Claude email&quot; covers three different jobs, and each needs something different:
+      </p>
+      <ul className="flex list-disc flex-col gap-1.5 pl-6">
+        <li>
+          <strong className="text-fg">Sending:</strong> Claude drafts in any chat. To send, it needs a connector with a send tool: the
+          Gmail connector has one, and the Microsoft 365 connector has one once your organization turns on its write tools.
+          <Cite s={S.claudeDocs} />
+          <Cite s={S.claudeM365} />
+        </li>
+        <li>
+          <strong className="text-fg">Reading:</strong> with Gmail or Microsoft 365 connected, Claude searches your mail and answers
+          questions from what it finds, such as what a customer said about a deadline. It sees only the mail your own account can
+          reach.<Cite s={S.claudeDocs} />
+          <Cite s={S.claudeM365} />
+        </li>
+        <li>
+          <strong className="text-fg">Following up:</strong> a mail connector gives Claude tools, not a sequence. Nothing in it remembers
+          which step each person is on, sends the next one days later, stops when someone replies, or holds to a daily limit. That takes an
+          outbound tool connected to Claude, such as Meerko (<a href="#how-to" className={link}>below</a>).
+        </li>
+      </ul>
+      <H2 id="connect">How to connect Gmail or Outlook to Claude</H2>
+      <p>
+        <strong className="text-fg">Gmail:</strong> open the Connectors directory in Claude, select Gmail, then connect and sign in to
+        Google. It&apos;s available on every Claude plan; on Team and Enterprise plans it appears only after an Owner or Primary Owner
+        enables it.<Cite s={S.claudeDocs} />
+      </p>
+      <p>
+        <strong className="text-fg">Outlook:</strong> Claude&apos;s Microsoft 365 connector is also on every plan and covers Outlook mail
+        and calendar, Teams, SharePoint and OneDrive. It&apos;s read-only by default. For work and school accounts an organization owner
+        enables it and a Microsoft Entra administrator consents once for the tenant; personal Microsoft accounts need no admin setup and
+        aren&apos;t shown on Team and Enterprise plans.<Cite s={S.claudeM365} /> More in the{" "}
+        <a href="/guides/outlook-mcp" className={link}>Outlook MCP guide</a>.
+      </p>
+      <p>
+        Meerko connects either mailbox the other way round: you connect Gmail, Outlook or any IMAP mailbox to Meerko, and Claude sends
+        through Meerko. You don&apos;t need Claude&apos;s own mail connectors for that.
+      </p>
+
       <H2 id="gmail">Claude&apos;s Gmail connector</H2>
       <p>
         Anthropic&apos;s help center lists what Claude can do with Gmail: search and read email, draft messages, send, reply and forward,
-        manage labels and threads, and list your drafts. By default Claude asks for your approval before each send, reply or forward.
-        <Cite s={S.claudeHelp} />
+        open attachments up to about 12 MB, manage labels and threads, and list your drafts. Outside Auto mode, Claude asks for your
+        approval before each send, reply or forward by default; in Auto mode these can run without asking unless an automated check
+        flags them as risky or your organization requires approval.<Cite s={S.claudeHelp} />
       </p>
       <p>
-        Anthropic&apos;s separate connector docs page describes it more narrowly: it says Claude reads and searches email only and
-        can&apos;t create, send or modify messages.<Cite s={S.claudeDocs} /> The two pages disagree as of today, so check the permissions
-        Google shows when you connect. On Team and Enterprise plans an Owner enables the connector first.<Cite s={S.claudeHelp} />
+        Anthropic&apos;s connector docs page lists the same sending tools, plus moving email to Trash and marking it as spam.
+        <Cite s={S.claudeDocs} /> On Team and Enterprise plans an Owner enables the connector first, and decides whether members may let
+        sends run without asking each time.<Cite s={S.claudeHelp} />
       </p>
       <p>
-        Either way, the Gmail connector works while you chat. It doesn&apos;t send the next step of a sequence three days later, and it
-        doesn&apos;t notice that someone replied after you closed the conversation.
+        The Gmail connector sends one email at a time when Claude decides to. It doesn&apos;t keep a sequence, so it won&apos;t send the
+        next step three days later on its own, or stop it for someone who replied.
       </p>
 
       <H2 id="how-to">How to send email from Claude or ChatGPT with Meerko</H2>

@@ -145,6 +145,7 @@ const corePages: Record<CoreSlug, AssistantPage> = {
     ],
     sources: [docsSources.claudeConnectors],
     guide: { href: "/guides/claude-for-sales", label: "Claude connectors, explained" },
+    emailGuide: { href: "/guides/can-claude-send-emails", label: "Email with Claude" },
     docs: "/docs/claude",
   },
 

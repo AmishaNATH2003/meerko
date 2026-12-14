@@ -53,7 +53,7 @@ export default function Page() {
       faq={[
         [
           "Can Claude send emails from Gmail?",
-          "Anthropic's help center says the Gmail connector can send, reply and forward, asking for approval before each by default. Its connector docs page still describes the connector as read-only, so check what your account shows.",
+          "Yes. Anthropic's help center and connector docs both say the Gmail connector can send, reply and forward, and outside Auto mode Claude asks for approval before each by default.",
         ],
         [
           "Is there an official Gmail MCP server?",
@@ -99,15 +99,13 @@ export default function Page() {
       <H2 id="claude">Claude&apos;s Gmail connector</H2>
       <p>
         Anthropic&apos;s help center lists what Claude can do with Gmail: search and read email, draft messages, send, reply and forward,
-        manage labels and threads, and list your drafts. By default Claude asks for your approval before each send, reply or forward. It
-        can&apos;t read attachment content, only metadata, and Google&apos;s API rate limits apply.<Cite s={S.claudeHelp} />
+        manage labels and threads, and list your drafts. Outside Auto mode, Claude asks for your approval before each send, reply or
+        forward by default. It can open attachments up to about 12 MB, and Google&apos;s API rate limits apply.<Cite s={S.claudeHelp} />
       </p>
       <p>
-        Anthropic&apos;s separate connector docs page describes it more narrowly: it says Claude reads and searches email only and
-        can&apos;t create, send or modify messages.<Cite s={S.claudeDocs} /> The two pages disagree as of today, so check the permissions
-        Google shows when you connect. The help center notes that Google&apos;s consent screen mentions sending.<Cite s={S.claudeHelp} />{" "}
-        For the short answer on sending, see{" "}
-        <a href="/guides/can-claude-send-emails" className="text-accent hover:underline">Can Claude send emails?</a>
+        Anthropic&apos;s connector docs page lists the same sending tools, plus moving email to Trash and marking it as spam.
+        <Cite s={S.claudeDocs} /> For everything else Claude does with email, from reading to follow-ups, see{" "}
+        <a href="/guides/can-claude-send-emails" className="text-accent hover:underline">email with Claude</a>.
       </p>
       <p>
         On Team and Enterprise plans an Owner enables the connector first, and decides whether members may let sends run without asking
