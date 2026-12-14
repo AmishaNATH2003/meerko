@@ -148,6 +148,8 @@ export interface GuideShellProps {
   cta?: keyof typeof ctas;
   children: React.ReactNode;
   description: string;
+  /** When this guide was last revised, if later than the shared CHECKED_ON date: shown as written, and as `iso` in the Article's dateModified. */
+  updated?: { label: string; iso: string };
 }
 
 const meta = "font-plex text-[12.5px] tracking-[0.6px] text-lk-dim uppercase";
@@ -165,6 +167,7 @@ export function GuideShell({
   cta = "start",
   children,
   description,
+  updated,
 }: GuideShellProps) {
   const guide = guideBySlug(slug);
   const related = relatedGuides(slug);
@@ -178,7 +181,7 @@ export function GuideShell({
     "@type": "Article",
     headline: h1,
     description,
-    dateModified: "2026-10-06",
+    dateModified: updated?.iso ?? "2026-10-06",
     publisher: { "@type": "Organization", name: "Meerko", url: site.url },
   };
   return (
@@ -236,7 +239,7 @@ export function GuideShell({
                   </div>
                 </div>
                 <p className="flex flex-wrap gap-x-5 gap-y-1">
-                  <span className={meta}>Updated {CHECKED_ON}</span>
+                  <span className={meta}>Updated {updated?.label ?? CHECKED_ON}</span>
                   <span className={meta}>Facts link to their sources</span>
                 </p>
               </header>

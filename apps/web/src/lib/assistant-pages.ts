@@ -240,6 +240,7 @@ const corePages: Record<CoreSlug, AssistantPage> = {
     ],
     sources: [docsSources.chatgptMcp],
     guide: { href: "/guides/chatgpt-for-sales", label: "ChatGPT connectors, explained" },
+    inboxGuide: { href: "/guides/can-chatgpt-send-emails#chatgpt-gmail", label: "ChatGPT with Gmail" },
     docs: "/docs/chatgpt",
   },
 

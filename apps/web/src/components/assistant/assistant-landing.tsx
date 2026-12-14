@@ -232,6 +232,11 @@ export function AssistantLanding({ slug }: { slug: AssistantSlug }) {
               <a href="/integrations/gmail" className={link}>Gmail →</a>
               <a href="/integrations/outlook" className={link}>Outlook →</a>
               <a href="/docs/mailboxes" className={link}>Mailboxes →</a>
+              {p.inboxGuide && (
+                <a href={p.inboxGuide.href} className={link}>
+                  {p.inboxGuide.label} →
+                </a>
+              )}
             </p>
           </div>
           <div className={`${box} flex flex-col gap-3 p-6`}>
